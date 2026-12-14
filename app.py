@@ -16,7 +16,7 @@ st.set_page_config(
     layout="wide"
 )
 
-API_URL = os.getenv("API_URL", "http://127.0.0.1:8001")
+API_URL = st.secrets.get("API_URL", os.getenv("API_URL", "http://127.0.0.1:8001"))
 
 st.title("Indian Banking Market Intelligence Platform")
 st.caption(
