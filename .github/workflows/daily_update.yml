@@ -3,7 +3,7 @@ name: Daily Banking Market Data Update
 
 on:
   schedule:
-    - cron: "15 11 * * 1-5"
+    - cron: "35 11 * * 1-5"
 
   workflow_dispatch:
 
